@@ -1,0 +1,23 @@
+# Hugging Face Transformers library
+transformers
+
+# Optimum with OpenVINO support
+optimum[openvino]
+
+# OpenVINO runtime (core library for inference)
+openvino
+
+# Tokenizer streaming
+sentencepiece
+
+# Accelerate Hugging Face models on CPU/GPU
+accelerate
+
+# For numeric operations
+numpy
+
+# For threading and performance utilities
+tqdm
+
+# Optional: caching and file handling
+requests
