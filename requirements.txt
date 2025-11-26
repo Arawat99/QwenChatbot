@@ -19,5 +19,8 @@ numpy
 # For threading and performance utilities
 tqdm
 
+# Pybind11 for C++ bindings
+pybind11
+
 # Optional: caching and file handling
 requests

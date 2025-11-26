@@ -1,7 +1,7 @@
-from QwenChatBot import QwenChatbot
+from Chatbot.QwenChatBot import QwenChatbot
 
 def main():
-    bot = QwenChatbot(model_name="Qwen/Qwen2.5-0.5B-Instruct", device="AUTO", cache_dir="./Model/Qwen")
+    bot = QwenChatbot(model_name="Qwen/Qwen2.5-0.5B-Instruct", device="AUTO", use_int8=True)
     print("Type 'exit', 'quit', or 'bye' to stop.\n")
     response = bot.generate_response("Hello, who are you?")
 
