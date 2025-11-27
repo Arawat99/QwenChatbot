@@ -3,3 +3,5 @@ Model
 __pycache__
 venv
 kernel.errors.txt
+.so
+fastllm.cpython-310-x86_64-linux-gnu.so

@@ -1,5 +1,6 @@
 from transformers import AutoModelForCausalLM, AutoTokenizer, TextIteratorStreamer
 from optimum.intel.openvino import OVModelForCausalLM
+from auto_build_cython import ensure_cython_built
 from optimum.intel import OVQuantizer
 from openvino.runtime import Core
 from threading import Thread
@@ -8,6 +9,10 @@ import shutil
 import sys
 import os
 
+
+# Uncomment the following lines for Cython optimized generation
+# ensure_cython_built()
+# from optimize.fastllm import fast_generate
 
 ie = Core()
 ie.set_property({"CPU_THREADS_NUM": 3})

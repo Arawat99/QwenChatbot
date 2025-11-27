@@ -19,8 +19,11 @@ numpy
 # For threading and performance utilities
 tqdm
 
-# Pybind11 for C++ bindings
-pybind11
+# Cython for performance optimization
+cython
+
+# For building Cython extensions
+setuptools
 
 # Optional: caching and file handling
 requests
