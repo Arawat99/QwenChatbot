@@ -1,9 +1,18 @@
 from Chatbot.QwenChatBot import QwenChatbot
+from agent import QwenChatModel
 
 def main():
-    bot = QwenChatbot(model_name="Qwen/Qwen2.5-0.5B-Instruct", device="AUTO", use_int8=True)
+    model = QwenChatbot(
+        model_name="Qwen/Qwen2.5-0.5B-Instruct", 
+        device="CPU", 
+        use_int8=True
+        )
+    
+
+    llm = QwenChatModel(chatbot=model)
+
     print("Type 'exit', 'quit', or 'bye' to stop.\n")
-    response = bot.generate_response("Hello, who are you?")
+    response = llm.ask("Hello, who are you?")
 
     try:
         while True:
@@ -12,7 +21,7 @@ def main():
                 print("Goodbye!")
                 break
 
-            response = bot.generate_response(user_input)
+            response = llm.ask(user_input)
             # print(f"AI: {response}\n")
 
     except KeyboardInterrupt:

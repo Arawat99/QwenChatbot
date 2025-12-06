@@ -27,3 +27,14 @@ setuptools
 
 # Optional: caching and file handling
 requests
+
+# web search capabilities
+duckduckgo-search
+
+# LangChain DuckDuckGo Search tool
+ddgs>=2.6.3
+
+# For building applications with LLMs
+langchain_community
+langchain
+langgraph
